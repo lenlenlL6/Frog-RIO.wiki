@@ -17,3 +17,6 @@ Each trap is defined differently; Currently, these are the traps that can be add
 
 # Fan
   It is a fan that will push the player upwards. Must be a **Point**.
+  |Property Name|Type|Description|
+  |-------------|----|-----------|
+  |id|Int|It should be 3, this is the **Fan** ID.|
