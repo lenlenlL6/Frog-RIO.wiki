@@ -15,7 +15,7 @@ Each trap is defined differently; Currently, these are the traps that can be add
   |id|Int|It should be 2, this is the **Falling Platform** ID.|
   |delay|Float|Delay in seconds until the platform is turned off.|
 
-# Fan
+# Fan <image src="https://i.ibb.co/0VhkGyn4/ezgif-com-animated-gif-maker-10.gif" width="48">
   It is a fan that will push the player upwards. Must be a **Point**.
   |Property Name|Type|Description|
   |-------------|----|-----------|
