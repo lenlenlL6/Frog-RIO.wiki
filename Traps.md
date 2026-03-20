@@ -26,4 +26,11 @@ Each trap is defined differently; Currently, these are the traps that can be add
   |Property Name|Type|Description|
   |-------------|----|-----------|
   |id|Int|It should be 4, this is the **Fire** ID.|
-  |delay|Float|The period in seconds between turning on and off.|
+  |delay|Float|The delay in seconds between turning on and off.|
+
+# Saw
+  It is a saw that moves according to a fixed cycle. It must be a **Polygon** with each vertex of the polygon being a point of the saw.
+  |Property Name|Type|Description|
+  |-------------|----|-----------|
+  |id|Int|It should be 5, this is the **Saw** ID.|
+  |delay|Float|The delay in seconds between each vertex of the polygon.|
