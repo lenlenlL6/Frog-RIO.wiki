@@ -10,3 +10,4 @@ Fruits are defined by points assigned the following properties:
   |1|<image src="https://i.ibb.co/216qTqVW/ezgif-com-animated-gif-maker.gif" width="64">|
   |2|<image src="https://i.ibb.co/sJJq5JXT/ezgif-com-animated-gif-maker-1.gif" width="64">|
   |3|<image src="https://i.ibb.co/gFFzNcN1/ezgif-com-animated-gif-maker-2.gif" width="64">|
+  |4|<image src="https://i.ibb.co/XxGN2vMd/ezgif-com-animated-gif-maker-3.gif" width="64">|
