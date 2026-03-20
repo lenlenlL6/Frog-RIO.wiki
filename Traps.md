@@ -20,3 +20,10 @@ Each trap is defined differently; Currently, these are the traps that can be add
   |Property Name|Type|Description|
   |-------------|----|-----------|
   |id|Int|It should be 3, this is the **Fan** ID.|
+
+# Fire
+  As a lighter, it will turn on and off in cycles. It must be a **Rectangle** with a size of 16x16.
+  |Property Name|Type|Description|
+  |-------------|----|-----------|
+  |id|Int|It should be 4, this is the **Fire** ID.|
+  |delay|Float|The period in seconds between turning on and off.|
