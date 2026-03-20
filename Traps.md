@@ -1,6 +1,6 @@
 Each trap is defined differently; Currently, these are the traps that can be added to the level:
 
-# Arrow <image src="https://i.ibb.co/j9JktdFs/ezgif-com-animated-gif-maker-8.gif" width="20">
+# Arrow <image src="https://i.ibb.co/j9JktdFs/ezgif-com-animated-gif-maker-8.gif" width="30">
   As an arrow trap, players who touch it will be propelled in a specific direction. Must be a **Point**.
   |Property Name|Type|Description|
   |-------------|----|-----------|
@@ -8,7 +8,7 @@ Each trap is defined differently; Currently, these are the traps that can be add
   |angle|Float|The rotation angle of the Arrow in degrees, 0 will be the upward direction.|
   |strength|Float|The strength of the force.|
 
-# Falling Platform
+# Falling Platform <image src="https://i.ibb.co/MDCstr6h/ezgif-com-animated-gif-maker-9.gif" width="48">
   As a temporary platform, it will turn off and fall after a fixed period of time. Must be a **Point**.
   |Property Name|Type|Description|
   |-------------|----|-----------|
