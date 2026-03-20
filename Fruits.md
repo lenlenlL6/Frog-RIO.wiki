@@ -1,4 +1,4 @@
-Fruits are defined by points assigned the following properties:
+Fruit are defined by points assigned the following properties:
 
   |Property name|Type|Description|
   |-------------|----|-----------|
