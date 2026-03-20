@@ -8,4 +8,4 @@ Fruits are defined by points assigned the following properties:
   |Fruit ID|Preview|
   |--------|-----|
   |1|<image src="https://i.ibb.co/216qTqVW/ezgif-com-animated-gif-maker.gif" width="64">|
-  |2|<image src="https://i.ibb.co/sJJq5JXT/ezgif-com-animated-gif-maker-1.gif" width="64"|
+  |2|<image src="https://i.ibb.co/sJJq5JXT/ezgif-com-animated-gif-maker-1.gif" width="64">|
