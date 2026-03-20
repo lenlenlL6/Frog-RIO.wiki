@@ -46,3 +46,4 @@ Each trap is defined differently. Currently, these are the traps that can be add
   |Property Name|Type|Description|
   |-------------|----|-----------|
   |id|Int|It should be 7, this is the **Trampoline** ID.|
+  |strength|Float|The strength of the force.|
