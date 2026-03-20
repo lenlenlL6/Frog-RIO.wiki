@@ -21,7 +21,7 @@ Each trap is defined differently; Currently, these are the traps that can be add
   |-------------|----|-----------|
   |id|Int|It should be 3, this is the **Fan** ID.|
 
-# Fire
+# Fire <image src="https://i.ibb.co/Lz15GNvt/ezgif-com-animated-gif-maker-11.gif" width="22">
   As a lighter, it will turn on and off in cycles. It must be a **Rectangle** with a size of 16x16.
   |Property Name|Type|Description|
   |-------------|----|-----------|
