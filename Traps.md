@@ -1,4 +1,4 @@
-Each trap is defined differently; Currently, these are the traps that can be added to the level:
+Each trap is defined differently. Currently, these are the traps that can be added to the level:
 
 # Arrow <image src="https://i.ibb.co/j9JktdFs/ezgif-com-animated-gif-maker-8.gif" width="30">
   As an arrow trap, players who touch it will be propelled in a specific direction. Must be a **Point**.
@@ -34,3 +34,9 @@ Each trap is defined differently; Currently, these are the traps that can be add
   |-------------|----|-----------|
   |id|Int|It should be 5, this is the **Saw** ID.|
   |delay|Float|The delay in seconds between each vertex of the polygon.|
+
+# Spikes <image src="https://raw.githubusercontent.com/lenlenlL6/Frog-RIO/refs/heads/main/assets/Traps/Spikes/Idle.png" width="32">
+  This is a standard spike trap. It must be a **Rectangle** with a size of 16x16 on the tile where you want the spikes to be placed.
+  |Property Name|Type|Description|
+  |-------------|----|-----------|
+  |id|Int|It should be 6, this is the **Spike** ID.|
