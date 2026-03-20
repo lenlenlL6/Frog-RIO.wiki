@@ -7,4 +7,4 @@ Each level has the following layers:
   + __Goal__: It is an **Object Layer**. This will be the player's destination, so it should be placed close to the ground. Only one **Point** is allowed.
   + __Collider__: It is an **Object Layer**. It includes all the walls and the ground of the level. It only accepts rectangular objects, the property **canWallJump** can control whether a player can slide on it.
   + __Fruit__: It is an **Object Layer**. It includes all collectible items that can be used to increase player points, see more details at [Fruits](https://github.com/lenlenlL6/Frog-RIO/wiki/Fruits).
-  + __Trap__: It is an **Object Layer**. It includes all the traps; see more details at [Traps]().
+  + __Trap__: It is an **Object Layer**. It includes all the traps; see more details at [Traps](https://github.com/lenlenlL6/Frog-RIO/wiki/Traps).
