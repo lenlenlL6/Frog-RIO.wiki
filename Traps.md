@@ -40,3 +40,9 @@ Each trap is defined differently. Currently, these are the traps that can be add
   |Property Name|Type|Description|
   |-------------|----|-----------|
   |id|Int|It should be 6, this is the **Spike** ID.|
+
+# Trampoline <image src="https://i.ibb.co/8gcHMvtv/ezgif-com-animated-gif-maker-13.gif">
+  When a player steps on it, it will propel them upwards. It must be a **Point**.
+  |Property Name|Type|Description|
+  |-------------|----|-----------|
+  |id|Int|It should be 7, this is the **Trampoline** ID.|
