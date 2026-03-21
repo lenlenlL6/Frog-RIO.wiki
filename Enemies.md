@@ -13,3 +13,10 @@ Each enemy is defined differently. Currently, these are the enemies that can be 
   |-------------|----|-----------|
   |id|Int|It should be 2, this is the **Bat** ID.|
   |height|Float|This will be the height at which **Bat** can detect the player.
+
+# Bee
+  The bee will continuously shoot projectiles at the player, it will be defeated when the player touches it (it is not necessary to jump on its head). It must be a **Point**.
+  |Property Name|Type|Description|
+  |-------------|----|-----------|
+  |id|Int|It should be 3, this is the **Bee** ID.|
+  |delay|Float|The time period in seconds between each shot.
