@@ -48,7 +48,7 @@ Each trap is defined differently. Currently, these are the traps that can be add
   |id|Int|It should be 7, this is the **Trampoline** ID.|
   |strength|Float|The strength of the force.|
 
-# Spiked Ball
+# Spiked Ball <image src="https://raw.githubusercontent.com/lenlenlL6/Frog-RIO/refs/heads/main/assets/Traps/Spiked%20Ball/Spiked%20Ball.png">
   The spiked ball hanging fixedly swings periodically. It must be a **Point**.
   |Property Name|Type|Description|
   |-------------|----|-----------|
