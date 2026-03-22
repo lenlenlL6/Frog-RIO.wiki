@@ -20,3 +20,11 @@ Each enemy is defined differently. Currently, these are the enemies that can be 
   |-------------|----|-----------|
   |id|Int|It should be 3, this is the **Bee** ID.|
   |delay|Float|The time period in seconds between each shot.
+
+# Blue Bird <image src=https://i.ibb.co/TDhsYPqK/ezgif-com-animated-gif-maker-17.gif>
+  Flying high in a horizontal line. It must be a **Point**.
+  |Property Name|Type|Description|
+  |-------------|----|-----------|
+  |id|Int|It should be 4, this is the **Blue Bird** ID.|
+  |width|Float|The distance that **Blue Bird** will move.
+  |direction|Int|The initial direction in which **Blue Bird** will move.
