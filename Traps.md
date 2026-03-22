@@ -47,3 +47,13 @@ Each trap is defined differently. Currently, these are the traps that can be add
   |-------------|----|-----------|
   |id|Int|It should be 7, this is the **Trampoline** ID.|
   |strength|Float|The strength of the force.|
+
+# Spiked Ball
+  The spiked ball hanging fixedly swings periodically. It must be a **Point**.
+  |Property Name|Type|Description|
+  |-------------|----|-----------|
+  |id|Int|It should be 8, this is the **Spiked Ball** ID.|
+  |radius|Float|Radius in degrees of the circle.|
+  |range|Float|The rotation range in degrees showing **Spiked Ball** will sway at most how much.|
+  |delay|Float|The number of seconds each cycle needs to complete.|
+  |direction|Int|The default direction of **Spiked Ball**, 1 will be the right side, -1 will be the left side.|
